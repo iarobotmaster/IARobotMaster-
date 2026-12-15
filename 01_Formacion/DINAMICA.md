@@ -1,0 +1,2 @@
+# Dinámica
+Pendiente de consolidación.
