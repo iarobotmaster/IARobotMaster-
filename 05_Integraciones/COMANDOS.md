@@ -1,4 +1,4 @@
-# Protocolo de comandos v1.0
+# Protocolo de comandos v1.1
 Fecha: 2026-12-16. Implementación inicial solicitada por el usuario; revisable.
 Son convenciones de lenguaje para agentes, no comandos nativos ni ejecutables. Usar al inicio del mensaje; admitir lenguaje natural equivalente y argumentos entre comillas. Funcionan si el agente conoce este protocolo y tiene acceso al repositorio.
 
@@ -14,12 +14,22 @@ Son convenciones de lenguaje para agentes, no comandos nativos ni ejecutables. U
 | /tarea | descripción, opcional: prioridad y fecha | Registrar TASK-NNN en 00_Gestion/PENDIENTES.md; con ID y estado explícito, actualizar tarea existente. |
 | /aprendizaje | hallazgo, error o solución | Registrar LEARN-NNN en 00_Gestion/LECCIONES_APRENDIDAS.md, con evidencia y aplicabilidad. |
 | /estado | opcional: área | Leer estado, pendientes y decisiones; indicar último avance, bloqueos y próximos pasos. Solo lectura. |
-| /progreso | ID de práctica, estado, evidencia | Actualizar registro de formación 01_Formacion/Practicas/README.md sin inventar horas ni marcar completada sin evidencia. No sincroniza el Excel automáticamente. |
+| /progreso | ID de práctica, estado, evidencia | Actualizar PROGRESO.json, COMPETENCIAS.json e HISTORIAL.jsonl según corresponda en 01_Formacion/Seguimiento/, aplicando METODOLOGIA.md y sus condiciones de privacidad; sin inventar horas ni marcar completada sin evidencia. No sincroniza el Excel automáticamente. |
 | /sincronizar | opcional: área o alcance | Consolidar novedades relevantes del chat visible, contrastar con GitHub, actualizar registros no conflictivos y mostrar cambios; decisiones nuevas sin aprobación quedan como propuestas. |
 | /traspaso | opcional: objetivo y destino | Preparar resumen reutilizable con objetivo, avances, IDs, archivos, bloqueos y siguiente paso; solo guardar si se solicita. |
 | /auditar | opcional: área | Detectar duplicados, contradicciones, enlaces rotos, estados obsoletos y lagunas. Solo lectura; proponer correcciones. |
 | /exportar | ID, tema o documento | Entregar Markdown listo para descargar o copiar; no publicar salvo petición explícita. |
 | /corregir | ID y cambio | Corregir registro conservando ID y anotando revisión; cambios sustanciales de decisiones/reglas requieren aprobación explícita. |
+
+| /continuar | opcional: área o práctica | Recuperar último hito, bloqueos y siguiente paso; retomar la sesión conforme al roadmap. |
+| /evaluar | opcional: competencia o práctica | Proponer y realizar evaluación, comprobar respuestas o evidencias y registrar resultado solo cuando exista y sea seguro guardarlo. |
+| /dashboard | opcional: área | Calcular y mostrar indicadores derivados de los registros reales, con cobertura y fecha; solo lectura. |
+| /sesion | opcional: tiempo disponible y objetivo | Preparar sesión con objetivo, teoría necesaria, práctica, criterios de aceptación y cierre; no inventar tiempo disponible. |
+| /repasar | opcional: tema | Identificar lagunas y preparar ejercicios de refuerzo según evidencias; no asumir dominio. |
+| /historial | opcional: ID, área o periodo | Consultar eventos cronológicos y cambios del registro; solo lectura. |
+
+## Seguimiento automático
+Los seis comandos formativos adicionales y /progreso son opcionales. Aplicar siempre 01_Formacion/METODOLOGIA.md durante las sesiones, aunque no se use ningún comando. El registro individual requiere repositorio privado. Los archivos de seguimiento son la fuente consolidada; no mantener estados contradictorios en el índice de prácticas.
 
 ## Procedimiento común
 1. Identificar comando, alcance y contenido señalado. No asumir acceso a chats no visibles; pedir solo información imprescindible que no pueda recuperarse.
@@ -40,6 +50,12 @@ Son convenciones de lenguaje para agentes, no comandos nativos ni ejecutables. U
 - /sincronizar formación
 - /traspaso continuar P01.01 en Codex
 - /auditar redes sociales
+- /continuar
+- /evaluar cinemática directa
+- /dashboard
+- /sesion 45 minutos
+- /repasar vectores
+- /historial P16.01
 - /corregir KNOW-001: rectificar la convención de ejes
 
 ## Uso desde ChatGPT y Codex

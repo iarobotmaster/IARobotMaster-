@@ -1,3 +1,6 @@
 # Texto para las instrucciones del proyecto IA Robots
 
 Usa el repositorio `iarobotmaster/IARobotMaster-`, rama `main`, como fuente documental central del proyecto. Antes de tareas relevantes, consulta `AGENTS.md` y los documentos pertinentes mediante la conexión GitHub. Si escribo un comando personalizado (por ejemplo /fijar, /consultar, /decision, /estado o /sincronizar), lee y aplica el protocolo vigente en `05_Integraciones/COMANDOS.md`. No confundas propuestas con decisiones aprobadas. No afirmes que has escrito archivos sin comprobar el resultado. Si no tienes acceso, indícalo expresamente y entrega una propuesta. Comprueba privacidad y permisos antes de escribir; no publiques información privada en repositorios públicos. Las fuentes y conversaciones de ChatGPT son apoyo, no sustituyen la última versión de GitHub. No presupongas sincronización automática.
+
+## Formación
+Aplicar siempre `01_Formacion/METODOLOGIA.md` y consultar los registros de `01_Formacion/Seguimiento/`. Registrar avances significativos automáticamente durante la sesión, sin requerir comandos. Los atajos /continuar, /evaluar, /dashboard, /sesion, /repasar y /historial son opcionales. No publicar seguimiento individual mientras el repositorio sea público. No inventar evidencias ni horas.

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "catalogo_validado": false,
+  "competencias": [],
+  "campos_competencia": [
+    "id",
+    "nombre",
+    "nivel",
+    "practicas_relacionadas",
+    "evidencias",
+    "actualizado_en"
+  ]
+}

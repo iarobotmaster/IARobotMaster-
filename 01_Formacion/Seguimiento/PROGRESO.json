@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "estado_registro": "sin_importar",
+  "catalogo_validado": false,
+  "practicas": [],
+  "campos_practica": [
+    "id",
+    "nombre",
+    "estado",
+    "nivel_aprendizaje",
+    "horas_previstas",
+    "horas_reales",
+    "subtareas",
+    "criterios_aceptacion",
+    "evidencias",
+    "dificultades",
+    "siguiente_paso",
+    "actualizado_en"
+  ],
+  "nota": "Plantilla vacía; no implica que no haya avances. Importar evidencias únicamente con privacidad adecuada."
+}
