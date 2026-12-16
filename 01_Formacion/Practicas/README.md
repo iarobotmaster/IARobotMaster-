@@ -1,2 +1,7 @@
 # Prácticas
 Registro inicial de IDs P00–P17. Consultar tracker original antes de establecer horas, estados o alcance definitivo.
+
+## Material incorporado
+
+- [P01.01 — Representación de vectores](fase_01/P01_vectores/P01_01_representacion_vectores.py): archivo inicial, pendiente de implementar.
+- [Origen y estado de la fase 1](fase_01/README.md).
