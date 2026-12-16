@@ -1,5 +1,45 @@
 # Roadmap de formación en robótica humanoide y Physical AI
 
+## KNOW-002 — Ruta práctica basada en proyectos (simulación primero)
+Fecha: 2026-12-16. Estado: vigente, aprobada mediante /fijar en el chat de prácticas de fase 1. Relaciones: KNOW-001, 01_Formacion/Practicas/README.md.
+
+Esta ruta es la base operativa para ordenar el aprendizaje. KNOW-001 conserva su vigencia como marco de competencias y materiales; se modifica el orden de ejecución, no los objetivos formativos. Priorizar construir, visualizar, mover y experimentar con robots. Introducir teoría matemática y física en el momento en que sea necesaria para resolver un problema práctico. Mantener los IDs originales P00–P17; aplazar los contenidos no realizados sin declararlos superados.
+
+| Etapa | Proyecto | Conceptos asociados |
+|---|---|---|
+| 1 | Primera pierna robótica simulada | MuJoCo, articulaciones, cuerpos rígidos |
+| 2 | Control articular en tiempo real | Cinemática directa, rotaciones |
+| 3 | Control cartesiano del pie XYZ | Cinemática inversa, Jacobianos |
+| 4 | Ejecutar un paso | Trayectorias, PID |
+| 5 | Construir un bípedo | Modelado 3D, dinámica |
+| 6 | Mantener el equilibrio | Centro de masas, estabilidad |
+| 7 | Caminar | Locomoción, planificación |
+| 8 | Simular un humanoide comercial | Modelos profesionales |
+| 9 | Entrenar mediante IA | Reinforcement learning |
+| 10 | Manipular objetos | Percepción, control |
+| 11 | Simular una aplicación industrial | Integración, automatización |
+| 12 | Transferir conocimientos a hardware | Sim-to-real |
+
+Herramientas: MuJoCo y Python primero; ROS 2 después; NVIDIA Isaac Sim e Isaac Lab en etapas posteriores. No implica comprar hardware ni instalar todas las herramientas ahora.
+
+### Secuencia inicial de simulación (P16)
+| ID | Resultado |
+|---|---|
+| P16.01 | Visualizar una pierna 2 DoF con cadera anclada |
+| P16.02 | Control manual de articulaciones |
+| P16.03 | Movimientos automáticos mediante Python |
+| P16.04 | Interfaz de control con deslizadores |
+| P16.05 | Control cartesiano mediante cinemática inversa |
+| P16.06 | Movimiento de un paso |
+| P16.07 | Pierna 6 DoF |
+| P16.08 | Bípedo |
+| P16.09 | Equilibrio |
+| P16.10 | Humanoide completo |
+
+P16.01: instalación y comprobación de MuJoCo, modelo MJCF (pierna con fémur y tibia de 0,40 m, dos articulaciones rotacionales, pie, gravedad y actuadores de posición), arranque del visor mediante Python. Siguiente hito: verificar apertura del visor y funcionamiento del modelo. No se afirma que la simulación se haya ejecutado. Los subapartados P16.01.01–P16.01.04 corresponden a instalación, estructura, diseño y arranque, respectivamente.
+
+Metodología: sesiones con resultados visibles, explicación contextual de matemáticas y física, código reproducible y validaciones antes de cerrar prácticas. El registro individual de progreso y el Excel se gestionan por separado.
+
 ## KNOW-001 — Fases y materiales de formación
 Fecha: 2026-12-16. Estado: vigente como ruta formativa de referencia, fijada por petición explícita /fijar. Origen: chat «Ruta de robótica humanoide» (2026-12-11). Relaciones: DEC-001, 01_Formacion/Practicas/README.md. No implica contratación de cursos ni compra de hardware.
 
