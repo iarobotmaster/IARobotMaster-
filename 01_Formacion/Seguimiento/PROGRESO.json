@@ -1,8 +1,78 @@
 {
   "schema_version": 1,
-  "estado_registro": "sin_importar",
+  "estado_registro": "parcial",
   "catalogo_validado": false,
-  "practicas": [],
+  "practicas": [
+    {
+      "id": "P16.01",
+      "nombre": "Primera simulación en MuJoCo",
+      "estado": "completada",
+      "nivel_aprendizaje": 3,
+      "horas_previstas": null,
+      "horas_reales": null,
+      "subtareas": [
+        {
+          "id": "P16.01.01",
+          "nombre": "Instalación",
+          "estado": "completada"
+        },
+        {
+          "id": "P16.01.02",
+          "nombre": "Estructura",
+          "estado": "completada"
+        },
+        {
+          "id": "P16.01.03",
+          "nombre": "Diseño",
+          "estado": "completada"
+        },
+        {
+          "id": "P16.01.04",
+          "nombre": "Arranque",
+          "estado": "completada"
+        }
+      ],
+      "criterios_aceptacion": [
+        "Abrir el visor",
+        "Visualizar modelo articulado",
+        "Comprobar movimiento"
+      ],
+      "evidencias": [
+        {
+          "tipo": "declaracion_de_ejecucion",
+          "origen": "confirmación en sesión de prácticas",
+          "resultado": "MuJoCo instalado; visor operativo; fémur y tibia visibles; movimiento de actuadores comprobado. No se dispone de captura ni ejecución independiente."
+        }
+      ],
+      "dificultades": [],
+      "siguiente_paso": "P16.02",
+      "actualizado_en": "2026-12-17"
+    },
+    {
+      "id": "P16.02",
+      "nombre": "Control manual de articulaciones",
+      "estado": "en_curso",
+      "nivel_aprendizaje": 3,
+      "horas_previstas": null,
+      "horas_reales": null,
+      "subtareas": [],
+      "criterios_aceptacion": [
+        "Controlar ambos actuadores manualmente",
+        "Observar y comparar respuesta a consignas"
+      ],
+      "evidencias": [
+        {
+          "tipo": "declaracion_de_ejecucion",
+          "resultado": "Prueba inicial de movimiento mediante actuadores; oscilaciones observadas."
+        }
+      ],
+      "dificultades": [
+        "Analizar causa de rebotes u oscilaciones al cambiar consignas; diagnóstico no confirmado."
+      ],
+      "siguiente_paso": "Experimentar con ganancia, amortiguamiento y cambios de consigna; comparar sobreimpulso y asentamiento.",
+      "actualizado_en": "2026-12-17"
+    }
+  ],
   "campos_practica": [
     "id",
     "nombre",
@@ -17,5 +87,5 @@
     "siguiente_paso",
     "actualizado_en"
   ],
-  "nota": "Plantilla vacía; no implica que no haya avances. Importar evidencias únicamente con privacidad adecuada."
+  "nota": "Registro técnico parcial autorizado para publicación; no contiene datos personales. Catálogo y horas pendientes de importar; no equivale a porcentaje global."
 }
