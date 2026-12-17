@@ -40,6 +40,8 @@ P16.01: instalación y comprobación de MuJoCo, modelo MJCF (pierna con fémur y
 
 Metodología: sesiones con resultados visibles, explicación contextual de matemáticas y física, código reproducible y validaciones antes de cerrar prácticas. El registro individual de progreso y el Excel se gestionan por separado.
 
+La ejecución de cada práctica se rige además por [KNOW-003 — Aprendizaje integrado: teoría y práctica](METODOLOGIA.md#know-003--aprendizaje-integrado-teoría-y-práctica), con documentación teórica en las carpetas de cada bloque.
+
 ## KNOW-001 — Fases y materiales de formación
 Fecha: 2026-12-16. Estado: vigente como ruta formativa de referencia, fijada por petición explícita /fijar. Origen: chat «Ruta de robótica humanoide» (2026-12-11). Relaciones: DEC-001, 01_Formacion/Practicas/README.md. No implica contratación de cursos ni compra de hardware.
 

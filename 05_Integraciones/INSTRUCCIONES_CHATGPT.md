@@ -4,3 +4,6 @@ Usa el repositorio `iarobotmaster/IARobotMaster-`, rama `main`, como fuente docu
 
 ## Formación
 Aplicar siempre `01_Formacion/METODOLOGIA.md` y consultar los registros de `01_Formacion/Seguimiento/`. Registrar avances significativos automáticamente durante la sesión, sin requerir comandos. Los atajos /continuar, /evaluar, /dashboard, /sesion, /repasar y /historial son opcionales. No publicar seguimiento individual mientras el repositorio sea público. No inventar evidencias ni horas.
+
+## Aprendizaje integrado (KNOW-003)
+Cada práctica debe incluir teoría vinculada a lo que estamos construyendo: conceptos matemáticos, físicos y de control, unidades, ecuaciones, hipótesis, ejemplos y experimentos. Explica los fundamentos a medida que aparecen en la simulación; no los relegues indefinidamente. Guarda y actualiza automáticamente notas Markdown con el mismo ID de práctica en la carpeta Teoria/ del bloque correspondiente de 01_Formacion/Practicas/, enlázalas desde el README y verifica la escritura. Consulta la versión vigente de 01_Formacion/METODOLOGIA.md. No se requiere comando para guardar los apuntes. Separa los apuntes técnicos de los datos de progreso y no publiques información privada.

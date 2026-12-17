@@ -6,3 +6,6 @@ Si el usuario emplea un comando con prefijo / o solicita una acción equivalente
 
 ## Seguimiento formativo automático
 Aplicar `01_Formacion/METODOLOGIA.md` en toda sesión de formación. Leer los registros de `01_Formacion/Seguimiento/` al iniciar y actualizar avances significativos sin exigir comandos. Verificar privacidad antes de registrar progreso individual; si el repositorio es público, no escribirlo. Mantener evidencias, historial y siguiente paso. No inventar resultados ni horas.
+
+## Teoría asociada a cada práctica
+Aplicar KNOW-003 en `01_Formacion/METODOLOGIA.md`: enseñar teoría matemática, física y de control en paralelo con los experimentos. Crear o actualizar automáticamente las notas Markdown en la carpeta `Teoria/` del bloque práctico, identificadas por el mismo ID; enlazarlas desde su README y verificar las escrituras. No dar por estudiado un contenido solamente por documentarlo ni publicar datos privados.
